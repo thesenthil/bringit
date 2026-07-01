@@ -39,7 +39,7 @@ A comprehensive, full-stack grocery delivery platform built to replicate the cor
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/codersenthil/bringit.git
+git clone https://github.com/thesenthil/bringit.git
 cd bringit
 ```
 
